@@ -340,4 +340,4 @@
     drawCar(player.x, player.y, player.w, player.h, '#ef476f', true);
   </script>
 </body>
-</html>1
+</html>12
